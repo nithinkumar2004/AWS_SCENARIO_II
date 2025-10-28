@@ -1,0 +1,6 @@
+OrderID,CustomerID,Product,Quantity,Price,OrderDate
+1001,C001,Mobile,2,12000,2025-10-01
+1002,C003,Laptop,1,55000,2025-10-02
+1003,C002,Headphones,3,1500,2025-10-03
+1004,C004,Camera,1,32000,2025-10-03
+1005,C001,Charger,4,500,2025-10-04
